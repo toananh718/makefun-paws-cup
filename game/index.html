@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paws Cup — Dogs vs Cats Soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14161f;
+    height: 100%;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  h1 {
+    color: #ffd43b;
+    font-family: "Arial Black", sans-serif;
+    font-size: 26px;
+    margin: 0;
+    letter-spacing: 2px;
+  }
+  h1 span { color: #ffffff; font-size: 15px; letter-spacing: 1px; }
+  #game {
+    width: min(1280px, 96vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    background: #2b2d42;
+    border: 3px solid #ffd43b;
+    border-radius: 10px;
+    touch-action: none;
+  }
+  #help {
+    color: #ced4da;
+    font-size: 14px;
+    margin: 0;
+    text-align: center;
+  }
+  #status {
+    color: #868e96;
+    font-size: 12px;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+  <h1>PAWS CUP <span>— DOGS vs CATS · 5-a-side</span></h1>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="help">Arrows / WASD to run &nbsp;·&nbsp; Space to shoot &nbsp;·&nbsp; X to pass &nbsp;·&nbsp; Shift to sprint &nbsp;·&nbsp; Click the pitch to pass there &nbsp;·&nbsp; R to play again</p>
+  <p id="status">Loading…</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
